@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: persian-translate-api
+    env: python
+    buildCommand: ""
+    startCommand: "gunicorn server:app"
